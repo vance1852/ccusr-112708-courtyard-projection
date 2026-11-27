@@ -1,0 +1,147 @@
+{
+  "walls": {
+    "main": [
+      0,
+      0,
+      1000,
+      560
+    ],
+    "east": [
+      1000,
+      0,
+      1700,
+      560
+    ]
+  },
+  "protected": [
+    [
+      420,
+      0,
+      520,
+      170
+    ],
+    [
+      1520,
+      260,
+      1700,
+      560
+    ]
+  ],
+  "projectors": {
+    "p1": {
+      "boot": "a1",
+      "marker_set": "M1"
+    },
+    "p2": {
+      "boot": "b1",
+      "marker_set": "M2"
+    }
+  },
+  "marks": {
+    "M1": [
+      [
+        0,
+        0
+      ],
+      [
+        850,
+        0
+      ],
+      [
+        845,
+        550
+      ],
+      [
+        0,
+        560
+      ]
+    ],
+    "M2": [
+      [
+        790,
+        0
+      ],
+      [
+        1690,
+        0
+      ],
+      [
+        1670,
+        560
+      ],
+      [
+        800,
+        550
+      ]
+    ]
+  },
+  "shows": {
+    "wide": {
+      "needs_complete_subtitles": true,
+      "downsize": "short",
+      "subtitle_bounds": [
+        660,
+        495,
+        1000,
+        540
+      ]
+    },
+    "short": {
+      "needs_complete_subtitles": true,
+      "downsize": null,
+      "subtitle_bounds": [
+        100,
+        475,
+        460,
+        535
+      ]
+    }
+  },
+  "max_drift_cm": 10,
+  "masks": {
+    "k1": {
+      "mount": "b1",
+      "wall_bounds": [
+        [
+          400,
+          0,
+          545,
+          175
+        ]
+      ]
+    },
+    "k2": {
+      "mount": "b2",
+      "wall_bounds": [
+        [
+          1515,
+          255,
+          1700,
+          560
+        ]
+      ]
+    },
+    "k3": {
+      "mount": "b2",
+      "wall_bounds": [
+        [
+          1495,
+          235,
+          1700,
+          560
+        ]
+      ]
+    }
+  },
+  "wire_fields": {
+    "mount": "装架 坐标组",
+    "book": "场次 节目",
+    "mask": "装架 遮幅号 状态",
+    "output": "装架 场次 状态",
+    "protect": "区域 左 上 右 下",
+    "curtain": "设备 状态",
+    "corner": "装架 标记号 X Y",
+    "link": "连接态",
+    "query": "场次"
+  }
+}

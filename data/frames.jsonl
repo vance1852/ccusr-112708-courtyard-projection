@@ -1,0 +1,17 @@
+{"arrival":1,"received":0,"captured":0,"source":"p1","type":"mount","args":["b1","M1"]}
+{"arrival":2,"received":0,"captured":0,"source":"p2","type":"mount","args":["b2","M2"]}
+{"arrival":3,"received":1,"captured":1,"source":"desk","type":"book","args":["U1","wide"]}
+{"arrival":4,"received":2,"captured":2,"source":"p1","type":"mask","args":["b1","k1","applied"]}
+{"arrival":5,"received":3,"captured":3,"source":"p2","type":"mask","args":["b2","k2","applied"]}
+{"arrival":6,"received":4,"captured":4,"source":"p1","type":"output","args":["b1","U1","lit"]}
+{"arrival":7,"received":5,"captured":5,"source":"p2","type":"output","args":["b2","U1","lit"]}
+{"arrival":8,"received":7,"captured":7,"source":"p2","type":"corner","args":["b2",3,1708,552]}
+{"arrival":9,"received":8,"captured":8,"source":"desk","type":"protect","args":["window2",1500,240,1700,560]}
+{"arrival":10,"received":9,"captured":9,"source":"p2","type":"mask","args":["b2","k3","queued"]}
+{"arrival":11,"received":10,"captured":10,"source":"p2","type":"link","args":["offline"]}
+{"arrival":12,"received":11,"captured":11,"source":"desk","type":"book","args":["U2","short"]}
+{"arrival":13,"received":12,"captured":12,"source":"hand","type":"curtain","args":["p2","covered"]}
+{"arrival":14,"received":13,"captured":13,"source":"p1","type":"output","args":["b1","U2","lit"]}
+{"arrival":15,"received":13,"captured":9,"source":"p2","type":"mask","args":["b2","k2","applied"]}
+{"arrival":16,"received":14,"captured":14,"source":"desk","type":"query","args":["U1"]}
+{"arrival":17,"received":15,"captured":15,"source":"desk","type":"query","args":["U2"]}
